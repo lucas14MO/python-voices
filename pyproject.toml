@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pyv"
+version = "0.1.0"
+description = "CLI Text to Speech en Python"
+requires-python = ">=3.14.10"
+dependencies = [
+  "SQLAlchemy>=2.1.10",
+  "pyttsx3>=2.99",
+]
+
+[project.scripts]
+pyv = "app.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
