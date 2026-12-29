@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "pyv"
-version = "0.1.0"
+version = "0.1.1"
 description = "CLI Text to Speech en Python"
 requires-python = ">=3.14.10"
 dependencies = [
